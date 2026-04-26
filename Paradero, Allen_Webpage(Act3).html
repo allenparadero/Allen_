@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco GMO Awareness</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#eef7ee;
+            color:#2f4f2f;
+            line-height:1.6;
+        }
+
+        header{
+            background:linear-gradient(to right, #2e8b57, #66bb6a);
+            color:white;
+            text-align:center;
+            padding:50px 20px;
+        }
+
+        header h1{
+            font-size:45px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:18px;
+        }
+
+        nav{
+            background:#1f5d3a;
+            padding:15px;
+            text-align:center;
+            position:sticky;
+            top:0;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#c8facc;
+        }
+
+        .hero{
+            background:url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;
+            height:350px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero h2{
+            background:rgba(0,0,0,0.5);
+            padding:20px;
+            border-radius:10px;
+            font-size:35px;
+        }
+
+        .container{
+            width:90%;
+            max-width:1100px;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .section{
+            background:white;
+            margin-bottom:30px;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .section h2{
+            color:#228b22;
+            margin-bottom:15px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            margin-top:20px;
+        }
+
+        .card{
+            background:#f4fff4;
+            padding:20px;
+            border-left:6px solid #4caf50;
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card h3{
+            margin-bottom:10px;
+            color:#2e7d32;
+        }
+
+        footer{
+            background:#1f5d3a;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+        @media(max-width:768px){
+            header h1{
+                font-size:32px;
+            }
+
+            .hero h2{
+                font-size:24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Genetically Modified Organisms</h1>
+    <p>Understanding the Benefits and Risks of GMO Technology</p>
+</header>
+
+<section class="hero">
+    <h2>Eco-Friendly Innovation for the Future</h2>
+</section>
+
+<div class="container">
+
+    <section class="section" id="about">
+        <h2>What is GMO?</h2>
+        <p>
+            Genetically Modified Organisms, or GMOs, are living things like plants, animals, or bacteria that have been changed using science. 
+            Scientists change the DNA of these organisms to give them new traits. 
+            This can help crops grow faster, survive harsh weather, or resist pests. 
+            GMOs are often used in farming to improve food production and quality. 
+            Many foods we eat today, like corn and soy, may already come from GMO crops. 
+            People continue to study GMOs to understand their effects on health and the environment.
+        </p>
+    </section>
+
+    <section class="section" id="advantages">
+        <h2>Advantages of GMO</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Higher Crop Yield</h3>
+                <p>
+                    GMO crops can grow faster and produce more food than regular crops. 
+                    This helps farmers earn more and provide enough food for people. 
+                    It is useful in places where food is limited. 
+                    More food production can help reduce hunger in some areas. 
+                    It also makes farming more efficient.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Pest Resistance</h3>
+                <p>
+                    Some GMO plants are designed to fight insects and pests. 
+                    This means farmers do not need to use too many chemical pesticides. 
+                    Less pesticide use is better for the environment and human health. 
+                    It also lowers farming costs. 
+                    Crops are more protected and can grow better.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Better Nutrition</h3>
+                <p>
+                    GMOs can be made to have more vitamins and nutrients. 
+                    For example, some rice is made to have more vitamin A. 
+                    This helps people who do not get enough nutrients from food. 
+                    It can improve health, especially in poor communities. 
+                    Better nutrition supports stronger bodies and minds.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="disadvantages">
+        <h2>Disadvantages of GMO</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Health Concerns</h3>
+                <p>
+                    Some people worry that GMO foods may cause allergies. 
+                    Others are concerned about unknown long-term effects. 
+                    There is still ongoing research about GMO safety. 
+                    Not everyone feels comfortable eating modified food. 
+                    These concerns make people question GMO use.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Environmental Risks</h3>
+                <p>
+                    GMO crops may affect natural plants and animals. 
+                    They can create strong weeds that are hard to control. 
+                    This can disturb the balance of ecosystems. 
+                    Some insects may also become resistant over time. 
+                    Careful management is needed to avoid these problems.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Ethical Issues</h3>
+                <p>
+                    Some people believe changing genes is not natural. 
+                    They think humans should not control nature in this way. 
+                    There are also concerns about big companies controlling food supply. 
+                    Farmers may depend on expensive GMO seeds. 
+                    These issues raise questions about fairness and responsibility.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="environment">
+        <h2>GMOs and the Environment</h2>
+        <p>
+            GMOs can help reduce the use of harmful chemicals like pesticides. 
+            This can make farming safer for the environment. 
+            They can also help crops grow in dry or poor soil conditions. 
+            However, GMOs may still affect biodiversity if not managed properly. 
+            It is important to follow strict rules and careful planning when using GMOs. 
+            Sustainable farming and responsible science are needed to protect nature.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Eco GMO Awareness | Created for Activity 3 by: Allen Paradero</p>
+</footer>
+
+</body>
+</html>
